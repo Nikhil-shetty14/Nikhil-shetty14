@@ -183,17 +183,20 @@ fun_fact: "⚡ Just Fixing the Future 🚀"
 
 ## 🏆 GitHub Trophy Case
 
+
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Nikhil-shetty14&theme=algolia&no-frame=true&no-bg=true&margin-w=15&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Nikhil-shetty14&theme=algolia&no-frame=true&no-bg=true&margin-w=15&row=1&column=7" alt="GitHub Trophies" />
 
 </div>
 
-<br>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:B084F9,100:00F0FF&height=3&width=100%" width="100%" alt="divider" />
 
-<br>
+<br/>
+
+
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
