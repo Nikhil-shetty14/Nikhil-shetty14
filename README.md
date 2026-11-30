@@ -103,19 +103,19 @@ fun_fact: "⚡ Just Fixing the Future 🚀"
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,typescript&theme=dark" />
 
 ### 🧩 Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,flutter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind&theme=dark" />
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,postgresql,prisma&theme=dark" />
 
 ### 🛠️ Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,unity&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 
 </div>
 
