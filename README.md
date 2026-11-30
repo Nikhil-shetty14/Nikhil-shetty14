@@ -372,15 +372,17 @@ Always. Open source, hackathon teams, freelance builds, or just a good technical
 
 <br/>
 
+
 <div align="center">
 
 ### 📊 Quick Stats
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/y/YOUR_USERNAME/YOUR_USERNAME?style=for-the-badge&color=00F0FF&label=Commits)
-![GitHub last commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/YOUR_USERNAME?style=for-the-badge&color=B084F9&label=Last%20Commit)
-![Repo Size](https://img.shields.io/github/repo-size/YOUR_USERNAME/YOUR_USERNAME?style=for-the-badge&color=00F0FF&label=Repo%20Size)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/y/Nikhil-shetty14/Nikhil-shetty14?style=for-the-badge&color=00F0FF&label=Commits)
+![GitHub last commit](https://img.shields.io/github/last-commit/Nikhil-shetty14/Nikhil-shetty14?style=for-the-badge&color=B084F9&label=Last%20Commit)
+![Repo Size](https://img.shields.io/github/repo-size/Nikhil-shetty14/Nikhil-shetty14?style=for-the-badge&color=00F0FF&label=Repo%20Size)
 
 </div>
+
 
 <br/>
 
